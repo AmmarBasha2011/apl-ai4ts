@@ -1,0 +1,20 @@
+{
+  "name": "ai4ts",
+  "package": "ai4ts",
+  "version": "1.0.0",
+  "title": "مكتبة ai4ts للغة APL",
+  "description": "مكتبة ai4ts للغة APL. كلمات عربية للغة APL تلف حزمة ai4ts.",
+  "entry": "ai4ts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ai4ts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ai4ts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ai4ts"
+}
